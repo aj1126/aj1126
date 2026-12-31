@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Albert E. Jukes III (A.J). Systems architect, software engineer, audio engineer. AJukesProduction">
+  <rect width="1200" height="280" rx="16" fill="#0b0b10"/>
+  <g fill="#bb86fc"><rect x="884" y="123" width="10" height="34" rx="5"/><rect x="906" y="105" width="10" height="70" rx="5"/><rect x="928" y="84" width="10" height="112" rx="5"/><rect x="950" y="110" width="10" height="60" rx="5"/><rect x="972" y="66" width="10" height="148" rx="5"/><rect x="994" y="92" width="10" height="96" rx="5"/><rect x="1016" y="50" width="10" height="180" rx="5"/><rect x="1038" y="80" width="10" height="120" rx="5"/><rect x="1060" y="104" width="10" height="72" rx="5"/><rect x="1082" y="72" width="10" height="136" rx="5"/><rect x="1104" y="96" width="10" height="88" rx="5"/><rect x="1126" y="118" width="10" height="44" rx="5"/></g>
+  <g font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+    <text x="64" y="122" font-size="60" font-weight="700" fill="#ffffff">Albert E. Jukes III (A.J)</text>
+    <text x="64" y="176" font-size="29" fill="#c9c9d6">Systems architect · Software engineer · Audio engineer</text>
+    <text x="64" y="228" font-size="24" font-weight="600" letter-spacing="1" fill="#bb86fc">AJukesProduction</text>
+  </g>
+</svg>
